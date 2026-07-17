@@ -1,0 +1,6 @@
+# Runtime log (gerado ao rodar)
+ponto_log.txt
+
+# Python
+__pycache__/
+*.pyc
